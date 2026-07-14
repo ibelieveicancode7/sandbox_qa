@@ -1,0 +1,34 @@
+# Локальные настройки редакторов кода
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# Python (кэш и виртуальные окружения)
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+.pytest_cache/
+
+# Java / Maven / Gradle
+target/
+build/
+.gradle/
+*.class
+
+# Node.js / Cypress / Playwright
+node_modules/
+.npm/
+package-lock.json
+yarn.lock
+
+# Логи и операционная система
+*.log
+.DS_Store
+Thumbs.db
